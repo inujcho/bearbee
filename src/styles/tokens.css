@@ -1,0 +1,20 @@
+/* Design Tokens — Inu Cho (Vintage Red & Black/Charcoal Editorial System) */
+
+:root {
+  --white: #f5f6f7;
+  --charcoal: #2b2b2d;
+  --black: #1c1c1e;
+  --red: #a8544e;
+  --red-dark: #8f433e;
+  --rule: rgba(43, 43, 45, 0.24);
+  --rule-strong: #2b2b2d;
+  --white-muted: rgba(245, 246, 247, 0.92);
+  --charcoal-muted: rgba(43, 43, 45, 0.78);
+
+  --font-impact: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Newsreader", Georgia, serif;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --max-w: 1120px;
+}

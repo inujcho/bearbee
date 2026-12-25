@@ -1,0 +1,139 @@
+@import "tailwindcss";
+@import "./styles/tokens.css";
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    background-color: #141416;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #141416;
+    color: var(--white);
+    caret-color: var(--red);
+  }
+
+  ::selection {
+    background-color: #a8544e;
+    color: #f5f6f7;
+  }
+
+  ::-moz-selection {
+    background-color: #a8544e;
+    color: #f5f6f7;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #141416;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(245, 246, 247, 0.22);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--red);
+  }
+}
+
+.paper-grain {
+  background-image: url("./assets/grain.png");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
+/* Heavy cardstock texture for the physical ticket surface */
+.ticket-cardstock {
+  background-color: #262324;
+  background-image:
+    radial-gradient(rgba(245, 246, 247, 0.03) 1px, transparent 0),
+    url("./assets/grain.png");
+  background-size: 6px 6px, 180px 180px;
+}
+
+/* Authentic concave vintage ticket-corner notches */
+.ticket-notched {
+  -webkit-mask-image:
+    radial-gradient(circle 14px at 0 0, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 100% 0, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 0 100%, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 100% 100%, transparent 13.5px, #000 14px);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(circle 14px at 0 0, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 100% 0, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 0 100%, transparent 13.5px, #000 14px),
+    radial-gradient(circle 14px at 100% 100%, transparent 13.5px, #000 14px);
+  mask-composite: intersect;
+}
+
+.font-impact {
+  font-family: var(--font-impact);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .booth-btn-lift {
+    transition: background-color 160ms ease, transform 160ms var(--ease-out);
+  }
+  .booth-btn-lift:hover {
+    transform: translateY(-1px);
+  }
+}
+
+/* Print layout for the Creator Physical QR Ticket Sheet */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #print-ticket-sheet,
+  #print-ticket-sheet * {
+    visibility: visible;
+  }
+
+  #print-ticket-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #1c1c1e !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

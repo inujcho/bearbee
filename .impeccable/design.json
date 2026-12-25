@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T07:08:34Z",
+  "title": "Design System: Semester Date Passbook",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Vintage Red",
+        "canonical": "#a8544e",
+        "tonalRamp": [
+          "oklch(24% 0.06 24)",
+          "oklch(34% 0.08 24)",
+          "oklch(44% 0.10 24)",
+          "oklch(53% 0.11 24)",
+          "oklch(62% 0.10 24)",
+          "oklch(73% 0.07 24)",
+          "oklch(84% 0.04 24)",
+          "oklch(94% 0.015 24)"
+        ]
+      },
+      "primary-deep": {
+        "role": "primary",
+        "displayName": "Vintage Red Deep",
+        "canonical": "#8f433e",
+        "tonalRamp": [
+          "oklch(20% 0.05 24)",
+          "oklch(30% 0.07 24)",
+          "oklch(40% 0.09 24)",
+          "oklch(47% 0.10 24)",
+          "oklch(58% 0.09 24)",
+          "oklch(70% 0.06 24)",
+          "oklch(82% 0.035 24)",
+          "oklch(93% 0.012 24)"
+        ]
+      },
+      "editorial-black": {
+        "role": "neutral",
+        "displayName": "Pure Editorial Black",
+        "canonical": "#1c1c1e",
+        "tonalRamp": [
+          "oklch(15% 0.004 260)",
+          "oklch(23% 0.004 260)",
+          "oklch(33% 0.004 260)",
+          "oklch(45% 0.004 260)",
+          "oklch(58% 0.004 260)",
+          "oklch(72% 0.003 260)",
+          "oklch(85% 0.003 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "deep-charcoal": {
+        "role": "neutral",
+        "displayName": "Deep Charcoal",
+        "canonical": "#2b2b2d",
+        "tonalRamp": [
+          "oklch(18% 0.004 260)",
+          "oklch(29% 0.004 260)",
+          "oklch(40% 0.004 260)",
+          "oklch(52% 0.004 260)",
+          "oklch(64% 0.003 260)",
+          "oklch(76% 0.003 260)",
+          "oklch(87% 0.002 260)",
+          "oklch(96% 0.002 260)"
+        ]
+      },
+      "archival-off-white": {
+        "role": "neutral",
+        "displayName": "Archival Off-White",
+        "canonical": "#f5f6f7",
+        "tonalRamp": [
+          "oklch(22% 0.004 250)",
+          "oklch(34% 0.004 250)",
+          "oklch(46% 0.004 250)",
+          "oklch(58% 0.004 250)",
+          "oklch(70% 0.003 250)",
+          "oklch(82% 0.003 250)",
+          "oklch(91% 0.002 250)",
+          "oklch(97% 0.002 250)"
+        ]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "rgba(43, 43, 45, 0.24)",
+        "tonalRamp": [
+          "oklch(20% 0.004 260)",
+          "oklch(30% 0.004 260)",
+          "oklch(42% 0.004 260)",
+          "oklch(54% 0.004 260)",
+          "oklch(66% 0.003 260)",
+          "oklch(78% 0.003 260)",
+          "oklch(88% 0.002 260)",
+          "oklch(96% 0.002 260)"
+        ]
+      },
+      "charcoal-muted": {
+        "role": "neutral",
+        "displayName": "Muted Charcoal",
+        "canonical": "rgba(43, 43, 45, 0.78)",
+        "tonalRamp": [
+          "oklch(20% 0.004 260)",
+          "oklch(30% 0.004 260)",
+          "oklch(42% 0.004 260)",
+          "oklch(54% 0.004 260)",
+          "oklch(66% 0.003 260)",
+          "oklch(78% 0.003 260)",
+          "oklch(88% 0.002 260)",
+          "oklch(96% 0.002 260)"
+        ]
+      },
+      "white-muted": {
+        "role": "neutral",
+        "displayName": "Muted Off-White",
+        "canonical": "rgba(245, 246, 247, 0.92)",
+        "tonalRamp": [
+          "oklch(22% 0.004 250)",
+          "oklch(34% 0.004 250)",
+          "oklch(46% 0.004 250)",
+          "oklch(58% 0.004 250)",
+          "oklch(70% 0.003 250)",
+          "oklch(82% 0.003 250)",
+          "oklch(91% 0.002 250)",
+          "oklch(97% 0.002 250)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Header passbook title and active ticket stub title."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings and print dialog title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Stub prompt headings and semester ledger card titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Ticket descriptions, personal blockquotes, form inputs, and helper copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked serial metadata, buttons, form labels, and status chips."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Archival 340ms stamp-press animation and crisp state transitions."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Vintage Red primary CTA for cashing in a ticket, copying a date note, or printing the QR sheet.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 22h14\"/><path d=\"M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77Z\"/><path d=\"M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-3-3c-1.66 0-3 1-3 3s1 2 1 3.5V13\"/></svg>Cash In This Ticket</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid var(--black, #1c1c1e); background: var(--red, #a8544e); color: var(--white, #f5f6f7); padding: 14px 20px; border-radius: 0; font-family: var(--font-impact, Archivo, sans-serif); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; cursor: pointer; transition: background-color 150ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)), transform 100ms ease; } .ds-btn-primary:hover { background: var(--red-dark, #8f433e); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--red, #a8544e); outline-offset: 2px; } .ds-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Pure Editorial Black secondary CTA used for saving a proposed date and time.",
+      "html": "<button type=\"submit\" class=\"ds-btn-secondary\">Save Time</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--black, #1c1c1e); background: var(--black, #1c1c1e); color: var(--white, #f5f6f7); padding: 10px 16px; border-radius: 0; font-family: var(--font-impact, Archivo, sans-serif); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-secondary:hover { background: var(--charcoal, #2b2b2d); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--red, #a8544e); outline-offset: 2px; }"
+    },
+    {
+      "name": "Outline Action Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Hairline-bordered paper button used for downloading an .ics calendar hold.",
+      "html": "<button type=\"button\" class=\"ds-btn-outline\"><svg class=\"ds-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><path d=\"M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8\"/><path d=\"M3 10h18\"/><path d=\"M16 19h6\"/><path d=\"M19 16v6\"/></svg>Download Calendar Hold (.ics)</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(43, 43, 45, 0.4); background: var(--white, #f5f6f7); color: var(--black, #1c1c1e); padding: 10px 16px; border-radius: 0; font-family: var(--font-impact, Archivo, sans-serif); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; cursor: pointer; transition: border-color 150ms ease, background-color 150ms ease; } .ds-btn-outline:hover { border-color: var(--black, #1c1c1e); background: rgba(28, 28, 30, 0.05); } .ds-btn-outline:focus-visible { outline: 2px solid var(--red, #a8544e); outline-offset: 2px; } .ds-icon { width: 14px; height: 14px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Active Ticket Stub",
+      "kind": "custom",
+      "refersTo": "card-ticket-stub",
+      "description": "Two-part perforated ticket stub pairing editorial prose with a dashed redemption panel and Vintage Red ink stamp.",
+      "html": "<div class=\"ds-stub\"><div class=\"ds-stub-body\"><h2 class=\"ds-stub-title\">Midnight Ramen &amp; Film</h2><div class=\"ds-stub-meta\">NO. 01 · VIDEO CALL · 2 HOURS</div><p class=\"ds-stub-desc\">We order noodles at the same time and watch a comfort movie together.</p><blockquote class=\"ds-stub-quote\">“No spoilers, extra broth.”</blockquote></div><div class=\"ds-stub-tear\"><div class=\"ds-stamp\"><div class=\"ds-stamp-title\">CASHED IN</div><div class=\"ds-stamp-time\">Dec 25, 2026</div></div></div></div>",
+      "css": ".ds-stub { display: grid; grid-template-columns: 1fr 240px; border: 1px solid var(--charcoal, #2b2b2d); background: var(--white, #f5f6f7); color: var(--charcoal, #2b2b2d); border-radius: 0; } .ds-stub-body { padding: 24px; } .ds-stub-title { margin: 0; font-family: var(--font-heading, Georgia, serif); font-size: 32px; font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; color: var(--black, #1c1c1e); } .ds-stub-meta { margin-top: 10px; font-family: var(--font-impact, Archivo, sans-serif); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(43, 43, 45, 0.7); } .ds-stub-desc { margin: 14px 0 0; font-family: var(--font-body, Georgia, serif); font-size: 16px; line-height: 1.6; } .ds-stub-quote { margin: 14px 0 0; border-left: 2px solid var(--red, #a8544e); padding-left: 16px; font-family: var(--font-body, Georgia, serif); font-size: 14px; font-style: italic; color: rgba(43, 43, 45, 0.85); } .ds-stub-tear { border-left: 1px dashed rgba(43, 43, 45, 0.45); padding: 24px; display: flex; align-items: flex-start; } .ds-stamp { display: inline-block; border: 2px solid var(--red, #a8544e); padding: 8px 16px; color: var(--red, #a8544e); transform: rotate(-4deg); } .ds-stamp-title { font-family: var(--font-impact, Archivo, sans-serif); font-size: 18px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.16em; } .ds-stamp-time { margin-top: 2px; font-family: var(--font-body, Georgia, serif); font-size: 11px; font-weight: 500; }"
+    },
+    {
+      "name": "Ledger Ticket Card (Selected)",
+      "kind": "card",
+      "refersTo": "card-ledger-selected",
+      "description": "Hairline-bordered ledger cell that inverts to Pure Editorial Black when selected.",
+      "html": "<button type=\"button\" class=\"ds-ledger-card ds-ledger-card--selected\"><div class=\"ds-ledger-top\"><span class=\"ds-ledger-meta\">NO. 01 · 2 HOURS</span><span class=\"ds-chip-cashed\">Cashed In</span></div><h3 class=\"ds-ledger-title\">Midnight Ramen &amp; Film</h3><p class=\"ds-ledger-desc\">We order noodles at the same time and watch a comfort movie together.</p></button>",
+      "css": ".ds-ledger-card { display: flex; flex-direction: column; text-align: left; width: 100%; border: 1px solid rgba(43, 43, 45, 0.25); padding: 24px; border-radius: 0; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-ledger-card--selected { background: var(--black, #1c1c1e); color: var(--white, #f5f6f7); } .ds-ledger-card:focus-visible { outline: 2px solid var(--red, #a8544e); outline-offset: 2px; } .ds-ledger-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; } .ds-ledger-meta { font-family: var(--font-impact, Archivo, sans-serif); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: rgba(245, 246, 247, 0.75); } .ds-chip-cashed { border: 1px solid var(--red, #a8544e); background: var(--red, #a8544e); color: var(--white, #f5f6f7); padding: 2px 8px; font-family: var(--font-impact, Archivo, sans-serif); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; } .ds-ledger-title { margin: 12px 0 0; font-family: var(--font-heading, Georgia, serif); font-size: 24px; font-weight: 600; line-height: 1.25; color: var(--white, #f5f6f7); } .ds-ledger-desc { margin: 8px 0 0; font-family: var(--font-body, Georgia, serif); font-size: 14px; line-height: 1.6; color: rgba(245, 246, 247, 0.8); }"
+    },
+    {
+      "name": "Date Proposal Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Sharp-cornered paper input paired with an uppercase Archivo field label.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Note or Craving</span><input type=\"text\" class=\"ds-input\" placeholder=\"e.g. After 8pm EST, Thai takeout\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-field-label { font-family: var(--font-impact, Archivo, sans-serif); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--charcoal, #2b2b2d); } .ds-input { border: 1px solid rgba(43, 43, 45, 0.35); background: var(--white, #f5f6f7); color: var(--black, #1c1c1e); padding: 10px 12px; border-radius: 0; font-family: var(--font-body, Georgia, serif); font-size: 14px; line-height: 1.5; } .ds-input::placeholder { color: rgba(43, 43, 45, 0.45); } .ds-input:focus { border-color: var(--red, #a8544e); outline: none; }"
+    },
+    {
+      "name": "Status Chip (Cashed In / Ready)",
+      "kind": "chip",
+      "refersTo": "badge-cashed-in",
+      "description": "Compact 0px-radius uppercase status indicator distinguishing claimed tickets from ready tickets.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-chip ds-chip--cashed\">Cashed In</span><span class=\"ds-chip ds-chip--ready\">Ready</span></div>",
+      "css": ".ds-chip-row { display: inline-flex; gap: 8px; } .ds-chip { padding: 2px 8px; border-radius: 0; font-family: var(--font-impact, Archivo, sans-serif); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; } .ds-chip--cashed { border: 1px solid var(--red, #a8544e); background: var(--red, #a8544e); color: var(--white, #f5f6f7); } .ds-chip--ready { border: 1px solid rgba(43, 43, 45, 0.3); background: transparent; color: rgba(43, 43, 45, 0.75); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Archival Ticket Stub & Correspondence Ledger",
+    "overview": "This system treats a digital date-ticket passbook like a physical piece of printed stationery: crisp 0px-radius paper stock, repeating paper-grain texture, hairline ink rules, and a single Vintage Red ink stamp reserved for the moment a ticket is claimed. Every surface is anchored in high-contrast monochrome ink and archival off-white paper so that romantic prose and personal notes read with the intimacy of a handwritten letter rather than a generic web form.\n\nThe layout pairs an authoritative Pure Editorial Black (`#1c1c1e`) header and footer frame with an expansive Archival Off-White (`#f5f6f7`) reading canvas. Interactive states rely on flat ink inversions, hairline border shifts, and a tactile 340ms stamp-press motion rather than soft drop shadows or rounded SaaS cards.",
+    "keyCharacteristics": [
+      "Zero-radius (`0px`) rectilinear geometry across every ticket stub, ledger cell, button, input, and status stamp",
+      "Repeating `256px` paper-grain overlay (`paper-grain`) unifying light and dark editorial bands",
+      "Three-voice editorial typography pairing `Cormorant Garamond` headings, `Newsreader` prose, and uppercase `Archivo` metadata",
+      "Single-accent Vintage Red (`#a8544e`) reserved for primary actions, redemption stamps, focus rings, and personal note accents"
+    ],
+    "rules": [
+      {
+        "name": "The One Ink Accent Rule",
+        "body": "Vintage Red (`#a8544e`) is reserved for redemption actions, stamped state, and editorial emphasis; never introduce secondary brand hues, pastel fills, or multi-color status palettes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Editorial Trio Rule",
+        "body": "Use `Cormorant Garamond` exclusively for headings, `Newsreader` for readable prose and form values, and `Archivo` exclusively for uppercase tracked metadata, badges, and button labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Convey containment through 1px hairline borders, dashed perforations, and tonal paper contrast rather than drop shadows on cards or buttons.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every corner at `0px` radius across cards, buttons, inputs, badges, and dialogs.",
+      "Do pair `Cormorant Garamond` headings, `Newsreader` body prose, and uppercase tracked `Archivo` labels (`0.12em`–`0.16em`).",
+      "Do reserve Vintage Red (`#a8544e`) strictly for primary actions, redemption stamps, focus outlines, and note accents.",
+      "Do apply the `paper-grain` texture across full-bleed header, body, footer, and modal surfaces."
+    ],
+    "donts": [
+      "Don't add border-radius, pill buttons, or soft drop shadows to ticket cards or form controls.",
+      "Don't introduce additional accent colors, gradients, or decorative icons outside the monochrome ink and Vintage Red palette.",
+      "Don't exceed `65ch` on prose paragraphs inside the header or ticket body."
+    ]
+  }
+}
